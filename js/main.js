@@ -75,7 +75,7 @@
         extra += h.codigo
           ? '<div class="codigo"><span class="codigo-etq">Código</span><span class="codigo-valor">' + esc(h.codigo) +
             ' <button class="copiar" type="button" data-texto="' + esc(h.codigo) + '" aria-label="Copiar código ' + esc(h.codigo) + '">' + icono("i-copiar") + "<span>Copiar</span></button></span>" +
-            (h.telefono ? '<span class="solo-telefono"><span class="st-aviso">Válido solo reservando por teléfono</span><a class="st-num" href="tel:+34' + h.telefono.replace(/\s/g, "") + '">' + icono("i-telefono") + esc(h.telefono) + "</a></span>" : "") + "</div>"
+            (h.telefono ? '<span class="solo-telefono"><span class="st-aviso">Válido solo reservando por teléfono</span></span>' : "") + "</div>"
           : '<div class="codigo"><span class="codigo-texto">' + esc(h.textoReserva || "") + "</span></div>";
       }
       return '<article class="tarjeta hotel">' +
