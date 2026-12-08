@@ -931,3 +931,9 @@ img.linea-icono { width: 82px; height: 74px; object-fit: contain; object-positio
 .st-num { display: inline-flex; align-items: center; gap: .4rem; font-family: var(--f-titulo); font-weight: 600; font-size: 1.15rem; letter-spacing: .08em; color: var(--azul-tinta); text-decoration: none; font-variant-numeric: lining-nums; }
 .st-num svg { width: 16px; height: 16px; color: var(--oro); }
 .hotel .boton[href^="tel:"] { white-space: nowrap; letter-spacing: .12em; padding-inline: 1.2em; }
+
+/* Separadores con los palos de la baraja (guiño a la magia) */
+.orn { color: var(--oliva, #8E8A5E); stroke-width: 1.2; }
+.orn .palo-azul { fill: var(--azul-tinta); stroke: none; }
+.orn .palo-oliva { fill: var(--oliva, #8E8A5E); stroke: none; }
+.orn-verde { color: var(--oliva, #8E8A5E); }
