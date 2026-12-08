@@ -119,6 +119,17 @@
       <path class="palo-azul" style="fill:var(--azul-tinta,#183D5E);stroke:none" transform="translate(129.5 12.3) scale(1.3)" d="M0,-1.4 a2.45,2.45 0 1 1 0.01,0 Z M-2.85,3.5 a2.45,2.45 0 1 1 0.01,0 Z M2.85,3.5 a2.45,2.45 0 1 1 0.01,0 Z M-0.75,0.4 C-0.6,3.4 -1.2,5.2 -2.2,6.2 H2.2 C1.2,5.2 0.6,3.4 0.75,0.4 Z"/>
       <path class="palo-oliva" style="fill:var(--oliva,#8E8A5E);stroke:none" transform="translate(147 12) scale(1.3)" d="M0,-6.2 Q1.7,-2.6 4.3,0 Q1.7,2.6 0,6.2 Q-1.7,2.6 -4.3,0 Q-1.7,-2.6 0,-6.2 Z"/>
     </symbol>
+    <symbol id="orn-corazon" viewBox="0 0 240 24">
+      <path fill="none" d="M10 12h98M132 12h98"/>
+      <path style="fill:var(--oliva,#8E8A5E);stroke:none" transform="translate(120 12) scale(1.3)" d="M0,5.6 C-2.2,3.7 -5.6,1.3 -5.6,-1.8 C-5.6,-4.5 -2.2,-5.6 0,-3.1 C2.2,-5.6 5.6,-4.5 5.6,-1.8 C5.6,1.3 2.2,3.7 0,5.6 Z"/>
+    </symbol>
+    <symbol id="orn-largo" viewBox="0 0 360 24">
+      <path fill="none" d="M10 12h130M220 12h130"/>
+      <path class="palo-azul" style="fill:var(--azul-tinta,#183D5E);stroke:none" transform="translate(153 12) scale(1.3)" d="M0,-6.2 C2.4,-3 6.1,-0.9 4.9,2 C4,4.2 1.6,4.1 0.7,2.6 C0.9,4.2 1.4,5.4 2.2,6.2 H-2.2 C-1.4,5.4 -0.9,4.2 -0.7,2.6 C-1.6,4.1 -4,4.2 -4.9,2 C-6.1,-0.9 -2.4,-3 0,-6.2 Z"/>
+      <path class="palo-oliva" style="fill:var(--oliva,#8E8A5E);stroke:none" transform="translate(171.5 12) scale(1.3)" d="M0,5.6 C-2.2,3.7 -5.6,1.3 -5.6,-1.8 C-5.6,-4.5 -2.2,-5.6 0,-3.1 C2.2,-5.6 5.6,-4.5 5.6,-1.8 C5.6,1.3 2.2,3.7 0,5.6 Z"/>
+      <path class="palo-azul" style="fill:var(--azul-tinta,#183D5E);stroke:none" transform="translate(189.5 12.3) scale(1.3)" d="M0,-1.4 a2.45,2.45 0 1 1 0.01,0 Z M-2.85,3.5 a2.45,2.45 0 1 1 0.01,0 Z M2.85,3.5 a2.45,2.45 0 1 1 0.01,0 Z M-0.75,0.4 C-0.6,3.4 -1.2,5.2 -2.2,6.2 H2.2 C1.2,5.2 0.6,3.4 0.75,0.4 Z"/>
+      <path class="palo-oliva" style="fill:var(--oliva,#8E8A5E);stroke:none" transform="translate(207 12) scale(1.3)" d="M0,-6.2 Q1.7,-2.6 4.3,0 Q1.7,2.6 0,6.2 Q-1.7,2.6 -4.3,0 Q-1.7,-2.6 0,-6.2 Z"/>
+    </symbol>
   </defs>
 </svg>
 
@@ -135,7 +146,7 @@
       <div class="sobre-zona">
         <div class="intro-titulo">
           <h1 id="intro-titulo"><span>Habéis recibido</span> una invitación</h1>
-          <svg class="orn orn-fino" aria-hidden="true"><use href="#orn"/></svg>
+          <svg class="orn orn-fino orn-fino-largo" aria-hidden="true"><use href="#orn-largo"/></svg>
         </div>
         <figure class="hueco hueco-decor hojas-sobre hojas-izq" data-archivo="hojas-sobre.webp" data-medidas="500×800 · rama vertical, PNG transparente"><img src="img/hojas-sobre.webp" alt=""></figure>
         <figure class="hueco hueco-decor hojas-sobre hojas-der" data-archivo="hojas-sobre.webp" data-medidas="500×800 · rama vertical, PNG transparente"><img src="img/hojas-sobre.webp" alt=""></figure>
@@ -164,7 +175,7 @@
       <img class="intro-lado intro-palacio" src="img/palacio.webp" alt="" width="800" height="1200">
     </div>
     <div class="intro-pie">
-      <svg class="orn orn-fino" aria-hidden="true"><use href="#orn"/></svg>
+      <svg class="orn orn-fino orn-fino-largo" aria-hidden="true"><use href="#orn-largo"/></svg>
       <button class="intro-abrir" type="button" id="abrir">Abrir invitación <svg><use href="#i-corazon"/></svg></button>
       <img class="ramita" src="img/ramita.png" alt="" width="172" height="44">
     </div>
@@ -216,7 +227,7 @@
     <div class="hero-texto">
       <p class="versal hero-ante">La boda de</p>
       <h2 class="hero-nombres nombres-boda" id="hero-titulo" tabindex="-1">Javi <img class="amp-img " src="img/ampersand.png" alt="&amp;" width="360" height="368"> Pilar</h2>
-      <svg class="orn"><use href="#orn"/></svg>
+      <svg class="orn"><use href="#orn-corazon"/></svg>
       <p class="versal hero-faltan">Faltan</p>
       <div class="cuenta" id="cuenta" aria-live="off">
         <div><b data-u="d">000</b><span>Días</span></div>
@@ -290,11 +301,11 @@
       <p class="subtitulo">Así viviremos nuestro gran día</p>
     </header>
     <ol class="linea">
-      <li><img class="linea-icono" src="img/icono-iglesia.png" alt="" width="120" height="120"><span class="linea-marca"></span><h3 class="versal">Ceremonia religiosa</h3><svg class="orn orn-mini"><use href="#orn"/></svg><p class="linea-lugar">Iglesia Nuestra Señora de los Ángeles (Pedrola)</p><p class="linea-hora">17:30 h</p></li>
-      <li><img class="linea-icono" src="img/icono-brindis.png" alt="" width="120" height="120"><span class="linea-marca"></span><h3 class="versal">Cóctel</h3><svg class="orn orn-mini"><use href="#orn"/></svg><p class="linea-lugar">Palacio de los Duques de Villahermosa (Pedrola)</p><p class="linea-hora">19:00 h</p></li>
-      <li><img class="linea-icono" src="img/icono-banquete.png" alt="" width="120" height="120"><span class="linea-marca"></span><h3 class="versal">Banquete</h3><svg class="orn orn-mini"><use href="#orn"/></svg><p class="linea-lugar">Salón Principal</p><p class="linea-hora">21:00 h</p></li>
-      <li><img class="linea-icono" src="img/icono-baile.png" alt="" width="120" height="120"><span class="linea-marca"></span><h3 class="versal">Fiesta</h3><svg class="orn orn-mini"><use href="#orn"/></svg><p class="linea-lugar">Apertura del baile</p><p class="linea-hora">23:00 h</p></li>
-      <li><img class="linea-icono" src="img/icono-autobus.png" alt="" width="120" height="120"><span class="linea-marca"></span><h3 class="versal">Fin de la celebración</h3><svg class="orn orn-mini"><use href="#orn"/></svg><p class="linea-lugar">Regreso a Zaragoza</p><p class="linea-hora linea-hora-texto">Detalles próximamente</p></li>
+      <li><img class="linea-icono" src="img/icono-iglesia.png" alt="" width="120" height="120"><span class="linea-marca"></span><h3 class="versal">Ceremonia religiosa</h3><svg class="orn orn-mini"><use href="#orn-corazon"/></svg><p class="linea-lugar">Iglesia Nuestra Señora de los Ángeles (Pedrola)</p><p class="linea-hora">17:30 h</p></li>
+      <li><img class="linea-icono" src="img/icono-brindis.png" alt="" width="120" height="120"><span class="linea-marca"></span><h3 class="versal">Cóctel</h3><svg class="orn orn-mini"><use href="#orn-corazon"/></svg><p class="linea-lugar">Palacio de los Duques de Villahermosa (Pedrola)</p><p class="linea-hora">19:00 h</p></li>
+      <li><img class="linea-icono" src="img/icono-banquete.png" alt="" width="120" height="120"><span class="linea-marca"></span><h3 class="versal">Banquete</h3><svg class="orn orn-mini"><use href="#orn-corazon"/></svg><p class="linea-lugar">Salón Principal</p><p class="linea-hora">21:00 h</p></li>
+      <li><img class="linea-icono" src="img/icono-baile.png" alt="" width="120" height="120"><span class="linea-marca"></span><h3 class="versal">Fiesta</h3><svg class="orn orn-mini"><use href="#orn-corazon"/></svg><p class="linea-lugar">Apertura del baile</p><p class="linea-hora">23:00 h</p></li>
+      <li><img class="linea-icono" src="img/icono-autobus.png" alt="" width="120" height="120"><span class="linea-marca"></span><h3 class="versal">Fin de la celebración</h3><svg class="orn orn-mini"><use href="#orn-corazon"/></svg><p class="linea-lugar">Regreso a Zaragoza</p><p class="linea-hora linea-hora-texto">Detalles próximamente</p></li>
     </ol>
     <div class="ramo-timeline" aria-hidden="true"><figure class="hueco hueco-decor deco-centro" data-archivo="ramo-horizontal.webp" data-medidas="acuarela sin fondo"><img src="img/ramo-horizontal.webp" alt="" loading="lazy"></figure></div>
   </div>

@@ -937,3 +937,19 @@ img.linea-icono { width: 82px; height: 74px; object-fit: contain; object-positio
 .orn .palo-azul { fill: var(--azul-tinta); stroke: none; }
 .orn .palo-oliva { fill: var(--oliva, #8E8A5E); stroke: none; }
 .orn-verde { color: var(--oliva, #8E8A5E); }
+
+/* Intro: líneas más largas a los lados de los palos */
+.orn-fino.orn-fino-largo { width: min(260px, 70vw); height: 18px; }
+
+/* ===== Apertura del sobre más natural =====
+   0 → .4s   el sello se levanta y se desvanece
+   .3 → 1.2s la solapa gira hacia atrás con curva suave (cambia de capa a mitad del giro)
+   1.05 → 2.65s la tarjeta sube despacio, desacelerando al final */
+.sobre-lacre { transition: transform .45s cubic-bezier(.4, 0, .2, 1), opacity .4s ease, filter .4s ease; }
+.intro.abierto .sobre-lacre { transform: translate(-50%, -62%) scale(.9); opacity: 0; filter: blur(1px); }
+.sobre-solapa { transition: transform .9s cubic-bezier(.45, .05, .25, 1) .3s, z-index 0s linear .75s; }
+.sobre-tarjeta { transition: transform 1.6s cubic-bezier(.22, .61, .25, 1) 1.05s, box-shadow 1.6s ease 1.05s; will-change: transform; }
+.intro.abierto .sobre-tarjeta { box-shadow: 0 -6px 22px rgba(24, 61, 94, .14); }
+.sobre-sello2 { transition: opacity .8s ease 2.3s; }
+.intro-titulo, .intro-pie .orn-fino, .intro-abrir, .intro-centro > .ramita { transition-duration: .5s; }
+.linea .orn-mini { width: 120px; height: 22px; }

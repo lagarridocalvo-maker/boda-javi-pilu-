@@ -236,7 +236,7 @@
       el.classList.add("abierto");
       var d = document.getElementById("descubrir");
       d.tabIndex = 0;
-      setTimeout(function () { d.focus({ preventScroll: true }); }, reducirMovimiento ? 0 : 1600);
+      setTimeout(function () { d.focus({ preventScroll: true }); }, reducirMovimiento ? 0 : 2600);
     };
     var entrar = function () {
       el.classList.add("saliendo");
