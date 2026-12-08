@@ -188,6 +188,7 @@
     var iban = document.getElementById("iban");
     if (C.iban) {
       iban.textContent = C.iban;
+      document.getElementById("copiar-iban").dataset.texto = C.iban.replace(/\s/g, "");
     } else {
       iban.textContent = "La compartiremos muy pronto";
       iban.parentElement.classList.add("pendiente");

@@ -17,6 +17,6 @@ window.BODA_CONFIG = {
   formularioURL: "",
 
   // Cuenta bancaria. Mientras esté vacío, se muestra «La compartiremos muy pronto».
-  iban: "",
+  iban: "ES87 0073 0100 5209 2012 1688",
   titulares: "Javier Gil y Pilar López"
 };

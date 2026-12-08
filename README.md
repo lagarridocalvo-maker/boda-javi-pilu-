@@ -74,7 +74,7 @@ Si alguna tarjeta de turismo se queda sin ilustración, también puedes usar una
 
 ## Pendiente de confirmar con Pilar
 - [ ] Enlace al formulario de confirmación → `js/config.js` (formularioURL). Debe preguntar por el autobús.
-- [ ] IBAN → `js/config.js`.
+- [x] IBAN → `js/config.js`.
 - [ ] Código del B&B: pone «BODA JAVIER 27 JULIO» pero la boda es el 24. ¿Es el código real del hotel?
 - [ ] Reina Petronila (51 min) e Hiberus (46 min): ¿minutos andando? ¿% de descuento? No estaban en la tabla original; se han añadido.
 - [ ] Palafox, Hesperia, Reina Petronila e Hiberus no aparecen en el mapa ilustrado (salen sin número en la tabla).
