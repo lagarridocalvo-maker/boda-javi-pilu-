@@ -913,3 +913,14 @@ img.linea-icono { width: 82px; height: 74px; object-fit: contain; object-positio
 /* Nuestro futuro: retrato acuarela frente al Pilar (img/foto-futuro.webp), sin máscara ni recorte */
 .futuro-foto { aspect-ratio: 900 / 951; max-width: 520px; overflow: visible; border-radius: 0; -webkit-mask-image: none; mask-image: none; }
 .futuro-foto img { object-fit: contain; }
+
+/* ===== Nombres de los novios como en la invitación impresa =====
+   Tipografía: Cormorant SC (versalitas), peso fino, muy espaciada, azul marino.
+   "&": caligráfico en verde oliva (img/ampersand.png), más grande que las letras y bajando por debajo de la línea. */
+:root { --f-nombres: "Cormorant SC", "Cormorant Garamond", Garamond, Georgia, serif; --oliva: #8E8A5E; }
+.nombres-boda { font-family: var(--f-nombres); font-weight: 400; color: var(--azul-tinta); letter-spacing: .14em; text-transform: none; line-height: 1; display: inline-flex; align-items: baseline; justify-content: center; white-space: nowrap; }
+.amp-img { display: inline-block; height: 1.45em; width: auto; margin: 0 .05em 0 -.04em; transform: translateY(.32em); }
+.hero-nombres.nombres-boda { font-size: clamp(2.4rem, 1.4rem + 3vw, 4.1rem); font-weight: 300; padding: .15em 0 .35em; color: var(--azul-tinta); }
+.tarjeta-nombres.nombres-boda { font-size: calc(var(--sw) * .088); font-weight: 400; color: var(--azul-tinta); margin-block: calc(var(--sw) * .01) calc(var(--sw) * .02); }
+.firma.nombres-boda { font-size: 1.35rem; font-weight: 500; letter-spacing: .16em; }
+@media (max-width: 520px) { .hero-nombres.nombres-boda { font-size: 2.35rem; letter-spacing: .1em; } }
