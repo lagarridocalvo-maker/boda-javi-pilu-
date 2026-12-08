@@ -953,3 +953,14 @@ img.linea-icono { width: 82px; height: 74px; object-fit: contain; object-positio
 .sobre-sello2 { transition: opacity .8s ease 2.3s; }
 .intro-titulo, .intro-pie .orn-fino, .intro-abrir, .intro-centro > .ramita { transition-duration: .5s; }
 .linea .orn-mini { width: 120px; height: 22px; }
+
+/* ===== Apertura del sobre (v3): clic → se abre la solapa → la tarjeta sale deslizándose despacio =====
+   La tarjeta empieza hundida dentro del sobre y recorre más distancia, con aceleración y frenada suaves. */
+.sobre-tarjeta { top: 30%; transition: transform 2.4s cubic-bezier(.45, .05, .2, 1) 1.15s; }
+.intro.abierto .sobre-tarjeta { transform: translateY(calc(var(--sh) * -.74)); }
+.sobre-solapa { transition: transform 1s cubic-bezier(.4, 0, .2, 1) .2s, z-index 0s linear .7s; }
+.intro.abierto .sobre-solapa { transform: perspective(900px) rotateX(180deg); }
+.sobre-solapa { transform: perspective(900px) rotateX(0deg); }
+.sobre-lacre { transition: transform .35s ease, opacity .3s ease, filter .3s ease; }
+/* sin segundo sello que aparece al final */
+.sobre-sello2 { display: none; }
