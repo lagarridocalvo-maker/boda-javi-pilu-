@@ -105,7 +105,7 @@ mark { background: var(--resalte); color: var(--carbon); padding: 0 .2em; border
 .orn-verde .orn-corazon { fill: var(--oro); }
 use { color: inherit; }
 
-/* Sello de lacre "J | P" (SVG #lacre: cera con borde irregular, relieve e iniciales hundidas) */
+/* Sello de lacre (SVG #lacre): cera con borde irregular y el monograma JP grabado */
 .sello { --s: 64px; width: var(--s); height: var(--s); display: inline-flex; padding: 0; border: 0; background: none; cursor: default; text-decoration: none; }
 .lacre-svg { width: 100%; height: 100%; filter: drop-shadow(0 1.5px 1.5px rgba(60, 50, 35, .25)) drop-shadow(0 4px 7px rgba(24, 61, 94, .18)); }
 .sello-grande { --s: 82px; }
