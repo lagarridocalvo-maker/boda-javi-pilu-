@@ -63,7 +63,10 @@
 
     var tarjeta = function (h) {
       var url = urlHotel(h);
-      var boton = url
+      var tel = h.telefono ? "+34" + h.telefono.replace(/\s/g, "") : "";
+      var boton = tel
+        ? '<a class="boton boton-oro" href="tel:' + tel + '">' + icono("i-telefono") + "Llamar para reservar</a>"
+        : url
         ? '<a class="boton boton-oro" href="' + esc(url) + '" target="_blank" rel="noopener">' + (h.especial ? "Reservar" : "Ver alojamiento") + icono("i-externo") + "</a>"
         : '<span class="boton boton-oro" aria-disabled="true">Enlace muy pronto</span>';
       var extra = "";
@@ -71,7 +74,8 @@
         extra += '<p class="hotel-tarifa">' + icono("i-rama") + "Tarifa especial para nuestros invitados" + icono("i-rama") + "</p>";
         extra += h.codigo
           ? '<div class="codigo"><span class="codigo-etq">Código</span><span class="codigo-valor">' + esc(h.codigo) +
-            ' <button class="copiar" type="button" data-texto="' + esc(h.codigo) + '" aria-label="Copiar código ' + esc(h.codigo) + '">' + icono("i-copiar") + "<span>Copiar</span></button></span></div>"
+            ' <button class="copiar" type="button" data-texto="' + esc(h.codigo) + '" aria-label="Copiar código ' + esc(h.codigo) + '">' + icono("i-copiar") + "<span>Copiar</span></button></span>" +
+            (h.telefono ? '<span class="solo-telefono"><span class="st-aviso">Válido solo reservando por teléfono</span><a class="st-num" href="tel:+34' + h.telefono.replace(/\s/g, "") + '">' + icono("i-telefono") + esc(h.telefono) + "</a></span>" : "") + "</div>"
           : '<div class="codigo"><span class="codigo-texto">' + esc(h.textoReserva || "") + "</span></div>";
       }
       return '<article class="tarjeta hotel">' +

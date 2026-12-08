@@ -924,3 +924,10 @@ img.linea-icono { width: 82px; height: 74px; object-fit: contain; object-positio
 .tarjeta-nombres.nombres-boda { font-size: calc(var(--sw) * .088); font-weight: 400; color: var(--azul-tinta); margin-block: calc(var(--sw) * .01) calc(var(--sw) * .02); }
 .firma.nombres-boda { font-size: 1.35rem; font-weight: 500; letter-spacing: .16em; }
 @media (max-width: 520px) { .hero-nombres.nombres-boda { font-size: 2.35rem; letter-spacing: .1em; } }
+
+/* Aviso de reserva solo por teléfono (B&B) */
+.solo-telefono { display: flex; flex-direction: column; align-items: center; gap: .15rem; margin-top: .5rem; padding-top: .45rem; border-top: 1px dashed rgba(201, 174, 128, .6); width: 100%; }
+.st-aviso { font-family: var(--f-titulo); font-style: italic; font-size: .95rem; color: var(--oliva, #8E8A5E); line-height: 1.25; }
+.st-num { display: inline-flex; align-items: center; gap: .4rem; font-family: var(--f-titulo); font-weight: 600; font-size: 1.15rem; letter-spacing: .08em; color: var(--azul-tinta); text-decoration: none; font-variant-numeric: lining-nums; }
+.st-num svg { width: 16px; height: 16px; color: var(--oro); }
+.hotel .boton[href^="tel:"] { white-space: nowrap; letter-spacing: .12em; padding-inline: 1.2em; }

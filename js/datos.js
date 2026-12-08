@@ -2,6 +2,7 @@
    CONTENIDO EDITABLE · hoteles, aparcamientos y turismo
    - "mapa": número del hotel en el mapa ilustrado (null si no aparece).
    - "imagen": nombre del archivo en /img. Si no existe, se ve un hueco.
+   - "telefono": si la tarifa solo vale reservando por teléfono. La tarjeta lo indica y el botón llama.
    - "enTabla: false": sale en su tarjeta pero no en la tabla comparativa (la tabla es la del guion de Pilar).
    ===================================================================== */
 window.BODA_DATOS = {
@@ -23,7 +24,7 @@ window.BODA_DATOS = {
     { nombre: "Hotel Catalonia El Pilar", mapa: 2, min: 4, estrellas: 4, descuento: "Tarifas fijas", especial: true,
       codigo: "BODA JAVIER Y PILAR", url: "https://www.cataloniahotels.com/es/hotel/catalonia-el-pilar", imagen: "hotel-catalonia.webp" },
     { nombre: "B&B Hotel Zaragoza Centro", mapa: 10, min: 8, estrellas: 2, descuento: "10%", especial: true,
-      codigo: "BODA JAVIER 27 JULIO", url: "https://www.hotel-bb.com/es/hotel/zaragoza-centro", imagen: "hotel-bb.webp" },
+      codigo: "BODA JAVIER 27 JULIO", telefono: "976 20 53 20", url: "https://www.hotel-bb.com/es/hotel/zaragoza-centro", imagen: "hotel-bb.webp" },
 
     // ---- Otras recomendaciones ----
     { nombre: "Hotel NH Ciudad de Zaragoza", mapa: 1, min: 5, estrellas: 4, descuento: null, especial: false,
